@@ -1,12 +1,15 @@
 # Introduction
+DroLa is a Secured Drone Monitering System using LORA.
+Nowadays Drones are flying here and their and this may cause a security and privacy issue. No authority to monitor and and identified the drones who flying and where. There is a significant requirement by authorities to know who are flying and whether they are registered or unregistered. This should be a secure system otherwise others may take the sensitive details of drones. Then it may cause for a drone hijack. Nowadays there are many kinds of commercial and noncommercial drones, then it required a common way to get drone id and location without accessing to the drone firmware. So we are introducing a simple secured system to monitor drones. This contains  separate Hardware units for drones which can easily mount on any kind of commercial or non-commercial drones. Then there is a server system and  Web base application for authorities to monitor drones. 
 
 # LoRa for Drone
-Lora module
+Lora is a low power communication mechanism which is available long communication range more than 10 meters. It is easy to setup a LoRa WAN and cover a large area. Some countries already have LoRa Networks which covers whole country. We are going to separately power this modules. So power consumption is a more considerable and LoRa is a good option for Low power Long Range Communication.
 
 # Secure Message protocol
-Why AES
+To monitor the drones End node modules transmit their id and location. This is a one way communication. We are using a micro-controller which has a low processing power and low memory, as the central processing unit of end node. So it is hard to run a heavy security protocol like RSA. At the current stage we are not using separate processing unit for security requirements, so AES is the greedy solution with currently available resources. But we can use a dedicated hardware for security purposes as a further development.
 
-protocol
+We are using a Ebyte E45-TTL-100_EN LoRa module. We configured module as describe in sections "Base station" and "End Node", but this is not the optimized selection. Ebyte LoRa enables 56 bytes of payload for a packet. So we think to pack the sensitive data to a single packet. packet payload structure is describes below.
+![packet payload structure](../blob/master/LoRa_End_Node/drola_packet.png?raw=true "Optional Title0")
 
 # End Point Nodes
 Shematic
