@@ -51,6 +51,11 @@ At the current stage, this demo uses two end nodes only. Those two noes are plac
 There is a demo video which shows the locations of a flying drone. 
 [Demo Videos](https://www.youtube.com/watch?v=1I--f2gv1WM&list=UUuT-aJUcxQLe6E5IRniEX6A&index=1)
 
-
+# Further Developments
+Use a trusted zone as a key storage for both end nodes and Base stations.
+Try to use a dedicated hardware for message encryption at the End Node level.
+Implement Key derivation and key transmission(to End node via a wired connection) option to web client. 
+Extent to send more details like speed of the drone.
+Improve web application to make it more user friendly.
 
 
