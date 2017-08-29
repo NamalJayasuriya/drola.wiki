@@ -20,6 +20,7 @@ We are using AES 256 CBC to encrypt sensitive data it allows 32 bytes per a cycl
 Shematic
 
 ![End Node hardware module](../blob/master/LoRa_End_Node/Drola_end_node.jpg?raw=true "Optional Title")
+![End Node Lora Params](../blob/master/LoRa_End_Node/lora_end_node_param.PNG?raw=true "Optional Title1.1")
 ![End Node Shematic](../blob/master/LoRa_End_Node/drola_end_node.png?raw=true "Optional Title1")
 
 [End Node schematic file](../blob/master/LoRa_End_Node/drola_end_node.sch)
@@ -27,6 +28,7 @@ Shematic
 Firmware
 
 # Drola Base Station
+![Base node Loara params](../blob/master/Drola_Base_Node/hardware/lora_base_node_param.PNG?raw=true "Optional Title2.1")
 ![Drola Base schematic](../blob/master/Drola_Base_Node/hardware/drola_base_node.png?raw=true "Optional Title2")
 
 [Drola Base schematic file](../blob/master/Drola_Base_Node/hardware/drola_base_node.sch)
