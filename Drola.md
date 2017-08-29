@@ -32,6 +32,7 @@ you can access the firmware for Drole end node [here](../blob/master/LoRa_End_No
 # Drola Base Station
 This is the current parameter settings for the Drola base node LoRA module. But this is not the optimized selection of parameters.
 ![Base node Loara params](../blob/master/Drola_Base_Node/hardware/lora_base_node_param.PNG?raw=true "Optional Title2.1")
+
 This the shematic for the circuit design of Lora Base node. You can just use a ttl module or rs232 module. but note that you need to pull up the M0 and M1 pins for Ebyte Lora Modules or you can use the the USB TTL provided with Ebyte LoRa modules.
 ![Drola Base schematic](../blob/master/Drola_Base_Node/hardware/drola_base_node.png?raw=true "Optional Title2")
 
