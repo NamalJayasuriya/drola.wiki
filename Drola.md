@@ -6,10 +6,15 @@ Nowadays Drones are flying here and their and this may cause a security and priv
 Lora is a low power communication mechanism which is available long communication range more than 10 meters. It is easy to setup a LoRa WAN and cover a large area. Some countries already have LoRa Networks which covers whole country. We are going to separately power this modules. So power consumption is a more considerable and LoRa is a good option for Low power Long Range Communication.
 
 # Secure Message protocol
+## Why AES
 To monitor the drones End node modules transmit their id and location. This is a one way communication. We are using a micro-controller which has a low processing power and low memory, as the central processing unit of end node. So it is hard to run a heavy security protocol like RSA. At the current stage we are not using separate processing unit for security requirements, so AES is the greedy solution with currently available resources. But we can use a dedicated hardware for security purposes as a further development.
-
+## Secure message flow
+Each drone has a public unique id. At the Base station A private unique is key is generate for each drone using base station master key and drone's unique id. drone sends unique id as plain text and sensitive data as cipher text. Base station can identify the drone using unique id and then decrypt data by generating the same key. This provides both encryption and authentication.
+## Payload structure
 We are using a Ebyte E45-TTL-100_EN LoRa module. We configured module as describe in sections "Base station" and "End Node", but this is not the optimized selection. Ebyte LoRa enables 56 bytes of payload for a packet. So we think to pack the sensitive data to a single packet. packet payload structure is describes below.
 ![packet payload structure](../blob/master/LoRa_End_Node/drola_packet.png?raw=true "Optional Title0")
+
+We are using AES 256 CBC to encrypt sensitive data it allows 32 bytes per a cycle. So we encrypt 32 bytes except unique id. So this takes only one cycle to encrypt the whole packet.
 
 # End Point Nodes
 Shematic
