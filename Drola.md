@@ -17,15 +17,14 @@ We are using a Ebyte E45-TTL-100_EN LoRa module. We configured module as describ
 We are using AES 256 CBC to encrypt sensitive data it allows 32 bytes per a cycle. So we encrypt 32 bytes except unique id. So this takes only one cycle to encrypt the whole packet.
 
 # End Point Nodes
-Shematic
-
+This is the Hardware module prototype for the Drola End Node which is designed to mount on a Drone.
 ![End Node hardware module](../blob/master/LoRa_End_Node/Drola_end_node.jpg?raw=true "Optional Title")
+This is the Lora module Parameters currently set for the Drola end node, but this is not the optimized parameter selection.
 ![End Node Lora Params](../blob/master/LoRa_End_Node/lora_end_node_param.PNG?raw=true "Optional Title1.1")
+This is shematic of the end node circuit design.
 ![End Node Shematic](../blob/master/LoRa_End_Node/drola_end_node.png?raw=true "Optional Title1")
-
-[End Node schematic file](../blob/master/LoRa_End_Node/drola_end_node.sch)
-
-Firmware
+You can get the shematic file designed using eagle [here](../blob/master/LoRa_End_Node/drola_end_node.sch).
+you can access the firmware for Drole end node [here](../blob/master/LoRa_End_Node/end_node_mcu/end_node_mcu.ino)
 
 # Drola Base Station
 ![Base node Loara params](../blob/master/Drola_Base_Node/hardware/lora_base_node_param.PNG?raw=true "Optional Title2.1")
