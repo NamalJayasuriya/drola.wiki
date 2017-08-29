@@ -21,9 +21,12 @@ This is the Hardware module prototype for the Drola End Node which is designed t
 ![End Node hardware module](../blob/master/LoRa_End_Node/Drola_end_node.jpg?raw=true "Optional Title")
 This is the Lora module Parameters currently set for the Drola end node, but this is not the optimized parameter selection.
 ![End Node Lora Params](../blob/master/LoRa_End_Node/lora_end_node_param.PNG?raw=true "Optional Title1.1")
+
 This is shematic of the end node circuit design.
 ![End Node Shematic](../blob/master/LoRa_End_Node/drola_end_node.png?raw=true "Optional Title1")
+
 You can get the shematic file designed using eagle [here](../blob/master/LoRa_End_Node/drola_end_node.sch).
+
 you can access the firmware for Drole end node [here](../blob/master/LoRa_End_Node/end_node_mcu/end_node_mcu.ino)
 
 # Drola Base Station
