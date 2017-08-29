@@ -48,7 +48,7 @@ There is a API with a python web socket server and a python web socket client. E
 At the current stage, this demo uses two end nodes only. Those two noes are placed nearby locations inside the university premises. This snapshot shows that how it receives locations from end nodes and how they are marked on the map. 
 ![Drola Base schematic](../blob/master/Drola_Base_Node/Drola_snap_4.png?raw=true "Optional Title3")
 
-This is a demo video which shows the locations of a flying drone. 
+There is a demo video which shows the locations of a flying drone. 
 [Demo Videos](https://www.youtube.com/watch?v=1I--f2gv1WM&list=UUuT-aJUcxQLe6E5IRniEX6A&index=1)
 
 
