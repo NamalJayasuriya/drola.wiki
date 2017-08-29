@@ -25,15 +25,18 @@ This is the Lora module Parameters currently set for the Drola end node, but thi
 This is shematic of the end node circuit design.
 ![End Node Shematic](../blob/master/LoRa_End_Node/drola_end_node.png?raw=true "Optional Title1")
 
-You can get the shematic file designed using eagle [here](../blob/master/LoRa_End_Node/drola_end_node.sch).
+You can get the shematic file for the Drola End Node, designed using eagle [here](../blob/master/LoRa_End_Node/drola_end_node.sch).
 
 you can access the firmware for Drole end node [here](../blob/master/LoRa_End_Node/end_node_mcu/end_node_mcu.ino)
 
 # Drola Base Station
+This is the current parameter settings for the Drola base node LoRA module. But this is not the optimized selection of parameters.
 ![Base node Loara params](../blob/master/Drola_Base_Node/hardware/lora_base_node_param.PNG?raw=true "Optional Title2.1")
+This the shematic for the circuit design of Lora Base node. You can just use a ttl module or rs232 module. but note that you need to pull up the M0 and M1 pins for Ebyte Lora Modules or you can use the the USB TTL provided with Ebyte LoRa modules.
 ![Drola Base schematic](../blob/master/Drola_Base_Node/hardware/drola_base_node.png?raw=true "Optional Title2")
 
-[Drola Base schematic file](../blob/master/Drola_Base_Node/hardware/drola_base_node.sch)
+You can get the shematic file for the Drola Base node, designed using eagle
+[here](../blob/master/Drola_Base_Node/hardware/drola_base_node.sch).
 ## Web Server
 ## Web Client
 ## API
